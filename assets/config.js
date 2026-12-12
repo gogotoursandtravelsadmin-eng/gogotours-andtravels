@@ -1,0 +1,2 @@
+window.GOGO=Object.freeze({name:'Go Go Tours and Travels',phone:'9500587375',displayPhone:'+91 95005 87375',whatsapp:'919500587375',email:'gogotoursandtravelsadmin@gmail.com',address:'13, MKP Garden, Koundampalayam, Coimbatore – 641030',hours:'8 AM – 10 PM',domain:'gogotoursandtravels.com'});
+window.waLink=(message='')=>'https://wa.me/'+GOGO.whatsapp+(message?'?text='+encodeURIComponent(message):'');
